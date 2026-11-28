@@ -6,7 +6,7 @@ import { defineConfig } from "vite"
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: process.env.GITHUB_ACTIONS ? "/project-inquiry/" : "/",
+  base: process.env.GITHUB_ACTIONS ? "/sanhao-tell-me-your-dream/" : "/",
   server: { host: "127.0.0.1", port: 5178, proxy: { "/api": "http://127.0.0.1:8765", "/qr": "http://127.0.0.1:8765" } },
   resolve: {
     alias: {
